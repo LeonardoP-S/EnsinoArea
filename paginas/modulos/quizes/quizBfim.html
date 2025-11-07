@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz — Básico (Fim)</title>
+  <link rel="stylesheet" href="/public/css/ativi.css">
+</head>
+<body>
+  <header class="quiz-header">
+    Quiz — Básico (Final)
+  </header>
+
+  <main>
+    <div class="container-quiz">
+      <!-- Exemplo simples de 3 perguntas -->
+      <div class="pergunta">
+      <p><strong>1. O que são navegadores web? Clique na opção verdadeira.</strong></p>
+      <label><input type="radio" name="q1" value="a"> (A) Sistemas de pastas para guardar documentos e imagens.</label><br>
+      <label><input type="radio" name="q1" value="b"> (B) Softwares usados para criar documentos e imagens.</label><br>
+      <label><input type="radio" name="q1" value="c"> (C) Softwares que permitem acessar, interagir e visualizar o conteúdo da Web.</label><br>
+      <label><input type="radio" name="q1" value="d"> (D) Programas pagos que vêm separados do computador.</label><br>
+    </div>
+
+    <!-- Pergunta 2 -->
+    <div class="pergunta">
+      <p><strong>2. Qual das afirmações abaixo é falsa sobre um navegador web?</strong></p>
+      <label><input type="radio" name="q2" value="a"> (A) Chrome: rastreia hábitos e histórico para personalizar anúncios.</label><br>
+      <label><input type="radio" name="q2" value="b"> (B) Edge: tem baixa compatibilidade e desempenho inferior.</label><br>
+      <label><input type="radio" name="q2" value="c"> (C) Opera GX: voltado para gamers, com Twitch e Discord integrados.</label><br>
+      <label><input type="radio" name="q2" value="d"> (D) Firefox: prioriza privacidade, personalização e desempenho.</label><br>
+    </div>
+
+    <!-- Pergunta 3 -->
+    <div class="pergunta">
+      <p><strong>3. Marque a afirmativa verdadeira sobre navegadores:</strong></p>
+      <label><input type="radio" name="q3" value="a"> (A) Qualquer navegador pode ser instalado em qualquer sistema operacional.</label><br>
+      <label><input type="radio" name="q3" value="b"> (B) Não é possível alterar o navegador padrão do sistema.</label><br>
+      <label><input type="radio" name="q3" value="c"> (C) Navegadores não exigem termos de uso.</label><br>
+      <label><input type="radio" name="q3" value="d"> (D) Todos os navegadores precisam ser comprados.</label><br>
+    </div>
+
+    <!-- Pergunta 4 -->
+    <div class="pergunta">
+      <p><strong>4. Qual é o navegador mais utilizado atualmente?</strong></p>
+      <label><input type="radio" name="q4" value="a"> (A) Chrome</label><br>
+      <label><input type="radio" name="q4" value="b"> (B) Edge</label><br>
+      <label><input type="radio" name="q4" value="c"> (C) Firefox</label><br>
+      <label><input type="radio" name="q4" value="d"> (D) Opera GX</label><br>
+    </div>
+
+    <!-- Pergunta 5 -->
+    <div class="pergunta">
+      <p><strong>5. Marque a afirmativa verdadeira sobre o Firefox:</strong></p>
+      <label><input type="radio" name="q5" value="a"> (A) Desenvolvido pela Mozilla, com código fechado ao público.</label><br>
+      <label><input type="radio" name="q5" value="b"> (B) Possui versões mobile, mas não sincroniza com o PC.</label><br>
+      <label><input type="radio" name="q5" value="c"> (C) Possui termos invasivos e pouca privacidade.</label><br>
+      <label><input type="radio" name="q5" value="d"> (D) Não é baseado no Chromium e usa seu próprio motor de renderização.</label><br>
+    </div>
+
+    <!-- Pergunta 6 -->
+    <div class="pergunta">
+      <p><strong>6. Qual das opções define melhor os navegadores web?</strong></p>
+      <label><input type="radio" name="q6" value="a"> (A) Não priorizam design ou desempenho.</label><br>
+      <label><input type="radio" name="q6" value="b"> (B) Proporcionam experiências distintas com foco em design, segurança e produtividade.</label><br>
+      <label><input type="radio" name="q6" value="c"> (C) Todos são idênticos entre si.</label><br>
+      <label><input type="radio" name="q6" value="d"> (D) São inseguros e problemáticos por natureza.</label><br>
+    </div>
+
+    <!-- Pergunta 7 -->
+    <div class="pergunta">
+      <p><strong>7. Qual é o ícone do navegador padrão do Windows?</strong></p>
+      <label><input type="radio" name="q7" value="a"> (A) <img src="/img/google-chrome-icon-1.png" alt="Ícone do Chrome" width="40"></label><br>
+      <label><input type="radio" name="q7" value="b"> (B) <img src="/img/FireFox-icon.png" alt="Ícone do Firefox" width="40"></label><br>
+      <label><input type="radio" name="q7" value="c"> (C) <img src="/img/MicrosoftEdge.webp" alt="Ícone do Edge" width="40"></label><br>
+      <label><input type="radio" name="q7" value="d"> (D) <img src="/img/brave-icon.png" alt="Ícone do Brave" width="40"></label><br>
+    </div>
+
+    <!-- Pergunta 8 -->
+    <div class="pergunta">
+      <p><strong>8. Qual característica pertence ao navegador Brave?</strong></p>
+      <label><input type="radio" name="q8" value="a"> (A) VPN gratuita e modo economia de bateria integrados.</label><br>
+      <label><input type="radio" name="q8" value="b"> (B) Possui IA integrada chamada Brave Leo AI.</label><br>
+      <label><input type="radio" name="q8" value="c"> (C) Alta compatibilidade e desempenho otimizado.</label><br>
+      <label><input type="radio" name="q8" value="d"> (D) Não é baseado no Chromium e usa motor próprio.</label><br>
+    </div>
+
+      <button type="button" onclick="quizBasicoFinal()">Finalizar Quiz</button>
+    </div>
+  </main>
+
+  <script src="/public/JavaScript/quizBfim.js"></script>
+
+  <script src="/public/JavaScript/load.js"></script>
+  
+</body>
+</html>

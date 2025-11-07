@@ -1,0 +1,73 @@
+E-Soft /
+└── /database                 # Scripts SQL ou configs do banco/ Acabei de criar (opcional)
+│    └── createTables.sql 
+│
+├── /img              # Logos, ícones e imagens do site
+│   
+├──/inicialpg
+│   ├──IDPAGE.html
+│   ├── login.html            # Tela de login
+│   ├── cadastro.html         # Tela de registro/cadastro              
+│
+├── node_modules
+│
+├──/paginas # Tudo do FRONT-END (parte visível do site)
+│   ├──/modulos # tem os html modulos nesta página além de outra com os quizes
+│   │   ├──/quizes # possui os htmls dos quizes são 3 para o módulo básico
+│   │   │   ├──quizB.html
+│   │   │   ├──quizBfim.html
+│   │   │   ├──quizBmeio.html
+│   │   ├──basico.html # Está práticamento pronto só falta uma parte da atividade interativa
+│   │   ├──basicoFim.html # Precisa só fazer o conteudo e atividade
+│   │   ├──basicoMeio.html # Precisa só terminar o conteudo e atividade
+│   │   ├──intermediário.html # é do módulo intermediário o inicio do conteudo
+│   ├──Ensino.html # área onde as atividades são feitas
+│   ├── index.html            # Página inicial (apresentação do site)
+│   ├── user.html             # Área do usuário (perfil)
+│   └──IDPAGE.html
+│   │
+├── /public
+│   ├── /css
+│   │   └── style.css         # Estilos gerais
+│   │
+│   ├── /js
+│   │   ├──/modulos
+│   │   │    ├── modulo.js
+│   │   │    └──notprogresso.js
+│   ├── basicoInterativo.js
+│   ├── login.js          # Script da página de login
+│   ├── cadastro.js       # Script da página de cadastro
+│   ├── user.js           # Script da área do usuário
+│   ├── geral.js          # Funções gerais (menu, header etc.)
+│   ├── geralPG.js #cuida das funções gerais de fora da pasta incialpg
+│   ├── quizB.js
+│   ├── quizBfim.js
+│   ├── quizBmeio.js
+│   ├── register.js
+│   └── logout.js         # Opcional (se quiser separar o logout)]
+│
+├── /src                   # Rotas do backend
+│   ├── /config 
+│   │    └──database.js
+│   ├── /routes                   # Rotas do backend
+│   │    └── authRoutes.js
+│   │    └── me
+│   │    └── UserRoutes.js
+│   ├── /controllers              # Lógica de controle (login, registro)
+│   │   └── UserController.js
+│   ├── /middleware 
+│   │    └──authmiddleware.js
+│   ├── /models                   # Modelos (Sequelize ou Mongoose)
+│   │   └── User.js
+│
+├── .env                       # Variáveis de ambiente (porta, JWT_SECRET, etc.)
+│
+├── capitulosC.JSON
+│
+├── package-lock.json
+│
+├── package.json # Configurações e dependências do projeto
+│
+├── server.js                 # Servidor principal Node.js (backend)
+│
+└──test-api.hhtp

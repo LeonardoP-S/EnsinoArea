@@ -1,0 +1,27 @@
+### Registrar novo usuário
+
+POST http://localhost:5037/api/auth/register
+Content-Type: application/json
+
+{
+  "firstName": "Leonardo",
+  "lastName": "Purissimo",
+  "email": "leonardo@example.com",
+  "password": "123456",
+  "role": "aluno"
+}
+
+### Fazer login
+POST http://localhost:5037/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "leonardo@example.com",
+  "password": "123456"
+}
+
+
+### Obter dados do usuário logado
+
+GET http://localhost:5037/api/me
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiZW1haWwiOiJsZW9uYXJkb0BleGFtcGxlLmNvbSIsImlhdCI6MTc2MDk4MDQ5NSwiZXhwIjoxNzYwOTg3Njk1fQ.yuiPnBmiRL8962DUvWxSTqsm0vVwratpaJXpjnIjZrI

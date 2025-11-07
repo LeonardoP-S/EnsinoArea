@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Soft</title>
+    <link rel="stylesheet" href="/public/css/visual.css">
+</head>
+<body>
+
+    <header>
+        <h1>E-Soft</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">inicio</a>
+        <a href="Ensino.html">Ensino</a>
+        <a href="user.html">Area do Aluno</a>
+        <button id="logoutButton">Sair</button>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Modulos de Ensino</h2>
+            <p>Aqui é área onde os módulos ficam para serem acessados. Ao concluir cada módulo, o próximo será desbloqueado.</p>
+        </section>
+
+        <!--Seleção de módulos-->
+        <section id="modulos">
+            <button onclick="abrirBasico()" id="btn-basico">Módulo Básico</button>
+            <button onclick="abrirIntermediario()" id="btn-inter">Módulo Intermediário</button>
+            <button id="btn-avancado">Módulo Avançado</button>
+        </section>
+
+        <!-- Subníveis Básico -->
+        <section id="nivel-basico" style="display:none">
+            <h3>Seleção de etapa</h3>
+            <button id="btn-basico-introducao">Introdução</button>
+            <button id="btn-basico-meio">Aprofundamento</button>
+            <button id="btn-basico-final">Final</button>
+        </section>
+
+        <!-- Subníveis Intermediário -->
+        <section id="nivel-intermediario" style="display:none">
+            <h3>Seleção de etapa</h3>
+            <button id="btn-inter-introducao">Introdução</button>
+            <button id="btn-inter-meio">Aprofundamento</button>
+            <button id="btn-inter-final">Final</button>
+        </section>
+
+        <!-- Container para carregar páginas HTML -->
+        <section id="modulo-container">
+            <p>Selecione um módulo para começar.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Site projetoIntegrador @ 2025 <a href="#">Quem Somos?</a></p>
+    </footer>
+
+    <script src="/public/JavaScript/ensino.js"></script>
+    <script src="/public/JavaScript/modulosjava/notprogresso.js"></script>
+    <script src="/public/JavaScript/geralPG.js"></script>
+    <script src="/public/JavaScript/load.js"></script>
+    <script src="/public/JavaScript/geral.js"></script>
+    <script src="/paginas/modulos/js/basico.js"></script>
+
+
+
+</body>
+</html>

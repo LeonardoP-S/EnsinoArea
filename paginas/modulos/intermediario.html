@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Educação</title>
+    <link rel="stylesheet" href="/public/css/visual.css">
+    <link rel="stylesheet" href="/public/css/interativo.css">
+</head>
+<body>
+    <header>
+        <h1>Módulo Intermediário</h1>
+    </header>
+
+    <section class="introdução">
+        <h2>Bem-Vindo ao Módulo Intermediário</h2>
+        <p>Aqui sera apresentado e explicando como funciona o navegador web Chrome.<br>
+        Você precisa ler todo o material até o final para liberar a prova.</p>
+    </section>
+
+    <main>
+        <section class="aulas">
+            <h3>Aulas do módulo</h3>
+
+            <article id="capitulo1">
+                <h2>Capitulo 1: Introdução ao Chrome </h2>
+                <h3>Oque é o chrome</h3>
+                    <div data-text-id="texto1" class="text-info">
+                        <p>O Google Chrome é um navegador web gratuito desenvolvido pelo Google, distribuição proprietária embora baseado em projetos de código aberto. como o Chromium e seu mecanismo de renderização Blink. Sua primeira versão pública apareceu como beta em 2 de setembro de 2008, e a primeira versão estável chegou logo depois., inicialmente para Windows; posteriormente estendido para macOS, Linux, Android e iOS. <br>
+                        O nome Chrome refere-se à estrutura da interface gráfica das aplicações, e desde o início do projeto focado em velocidade, segurança, estabilidade e uma interface simples. O mecanismo JavaScript V8 e a arquitetura multiprocesso com sandbox por aba têm sido dois pilares fundamentais para seu desempenho e isolamento de falhas ou códigos maliciosos. </p>
+                        <p>Link para visitar o texto original <strong><a href="https://informatecdigital.com/pt/O-que-%C3%A9-o-Google-Chrome-Guia-completo-do-navegador/"  target="_blank" rel="noopener">Clique aqui</a></strong></p>
+                        <h3>Caracteristicas do google chrome</h3>
+                        <ul>
+                            <li>1.<strong>Velocidade:</strong><p>O Google Chrome é conhecido por sua rapidez no carregamento de páginas e execução de aplicativos web. Isso se deve ao seu motor de renderização eficiente e ao uso de tecnologia de pré-carregamento de páginas.</p></li>
+                            <li>2.<strong>Seguraça:</strong><p> O navegador oferece várias camadas de segurança, incluindo proteção contra malware e phishing, além de atualizações automáticas para garantir que os usuários tenham sempre a versão mais segura.</p></li>
+                            <li>3.<strong>Interface Minimalista:</strong><p> O design do Chrome é simples e intuitivo, permitindo que os usuários acessem rapidamente as funções mais utilizadas. A barra de endereços, chamada de Omnibox, combina a pesquisa e a navegação em um único campo.</p></li>
+                            <li>4.<strong>Sincronização:</strong><p> O Chrome permite que os usuários sincronizem seus favoritos, senhas e configurações em todos os dispositivos, desde que estejam logados em sua conta do Google. Isso facilita o acesso a informações em diferentes plataformas.</p></li>
+                            <li>5.<strong>Extenções e Aplicativos:</strong><p> O navegador suporta uma vasta gama de extensões que podem ser instaladas para adicionar funcionalidades, como bloqueadores de anúncios, gerenciadores de senhas e ferramentas de produtividade. A Chrome Web Store oferece uma ampla seleção de opções.</p></li>
+                            <li>6.<strong>Compatibilidade com Padrões Web:</strong><p> O Google Chrome é compatível com os mais recentes padrões da web, garantindo que os sites funcionem corretamente e que os desenvolvedores possam utilizar as tecnologias mais recentes.</p></li>
+                            <li>7.<strong>Modo Anônimo</strong><p> O Chrome oferece um modo de navegação anônima, que permite aos usuários navegar sem que seu histórico de navegação seja salvo.
+                            Essas características fazem do Google Chrome um dos navegadores mais populares do mundo, com mais de 750 milhões de usuários.</p></li>
+                        </ul>
+            </article>
+
+            <article id="capitulo2">
+                <div class="video"><iframe width="560" height="315" src="https://www.youtube.com/embed/fDvbfYVt_zk?si=wusDbKPJFbzl7GNk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+                <p>link para o video original <a href="https://youtu.be/fDvbfYVt_zk?si=vtA6ML5l_YNr7mZ2">clique aqui</a>.</p>
+            </article>
+            <h3>Oque são as extensões do Chrome</h3>
+            <p>As extensões do Chrome são pequenos programas ou aplicativos que adicionam funcionalidades extras ao navegador. Elas podem ser baixadas e instaladas gratuitamente através da Chrome Web Store, que é a loja de aplicativos e extensões do Chrome. Essas extensões são desenvolvidas por terceiros e podem ser criadas para diferentes finalidades, desde melhorar a produtividade e organização até personalizar a aparência do navegador. Com as extensões, você pode adicionar novos recursos e ferramentas ao seu Chrome, tornando-o ainda mais poderoso e adaptado às suas necessidades. </p>
+
+            <div class="container-interativo">
+                <section class="interativo">
+                    <h2>Atividade Interativa: Vendo o Chrome pela primeira vez</h2>
+                    <div class="atividade-layout">
+                        <div id="balao-explicativo" class="balao"></div>
+                    </div>
+
+                    <div class="imagem-container">
+                        <img id="imagem-etapa" src="/img/chrome_icone.png" alt="Área de trabalho do Windows com Chrome">
+                        <button id="botao-chrome" class="botao-chrome"></button>
+                        <button id="botao-pesquisa" class="botao-pesquisa"></button>
+                    </div>
+
+                    <div class="controles">
+                        <button id="btn-proxima-etapa" style="display:none;">➡️ Próxima Etapa</button>
+                        <button id="btn-pular">⏭️ Pular Etapa</button>
+                    </div>
+
+                </section>
+            </div>
+
+        </section>
+
+        <section class="quiz">
+            <h2>Teste seu conhecimento!</h2>
+            <p id="final-conteudo">Após assistir às aulas e ler os textos, clique abaixo para iniciar o quiz para avançar ao próximo módulo, Boa sorte.</p>
+            <button onclick="window.location.href='/paginas/modulos/quizes/quizBmeio.html'">Iniciar Quiz</button>                 
+        </section>    
+    </main>
+    
+    <script src="/public/JavaScript/modulosjava/modulo.js"></script>
+    
+     <script src="/public/JavaScript/ensino.js"></script>
+
+    <script src="/public/JavaScript/modulosjava/notprogresso.js"></script>
+
+    <script src="/capitulosC.JSON"></script>
+
+    <script src="/public/JavaScript/intermediario.js"></script>
+</body>
+</html>

@@ -1,0 +1,324 @@
+.container-interativo {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  padding: 25px;
+  max-width: 1000px;
+  width: 90%;
+}
+
+.interativo h2 {
+  text-align: center;
+  color: #004c97;
+  margin-bottom: 20px;
+}
+
+.atividade-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.explicacao {
+  width: 35%;
+}
+
+.balao {
+  position: relative;
+  background: #ffffff;
+  border: 2px solid #0078d7;
+  border-radius: 10px;
+  padding: 18px;
+  font-size: 16px;
+  line-height: 1.5;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.balao::after {
+  content: "";
+  position: absolute;
+  top: 20px;
+  right: -12px;
+  border-width: 8px;
+  border-style: solid;
+  border-color: transparent transparent transparent #0078d7;
+}
+
+.imagem-container {
+  width: 60%;
+  text-align: center;
+  position: relative;
+}
+
+.imagem-container img {
+  max-width: 100%;
+  border-radius: 10px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+  transition: opacity 0.6s ease-in-out;
+}
+
+.power-botao {
+  position: absolute;
+  top: 40%;
+  left: 57%;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: none;
+  background: transparent !important; /* garante que NUNCA comece verde */
+  cursor: pointer;
+  transition: none;
+  outline: none;
+  box-shadow: none;
+}
+
+/* Nenhum efeito visual ao passar o mouse */
+.power-botao:hover {
+  background: transparent !important;
+  box-shadow: none;
+}
+
+/* Mesmo ao clicar ou ligado, nada muda visualmente */
+.power-botao:active,
+.power-botao.ligado {
+  background: transparent !important;
+  box-shadow: none;
+}
+
+
+.orientacao {
+  text-align: center;
+  margin-top: 20px;
+  color: #333;
+  font-size: 15px;
+}
+
+.controles {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.controles button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #0078d7;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.controles button:hover {
+  background: #005a9e;
+}
+
+/* Animação */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/*Área da atividade basicaFim*/
+
+/* ==================== BOTÕES FIXOS ==================== */
+.botao-edge {
+  position: absolute;
+  top: 10%;
+  left: 3%;
+  width: 30px;
+  height: 40px;
+  background-color: transparent;
+  color: white;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 20;
+}
+
+.botao-barra {
+  position: absolute;
+  top: 4%;
+  left: 7%;
+  width: 500px;
+  height: 16px;
+  background-color: transparent;
+  color: black;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 20;
+}
+
+.botao-instalar {
+  position: absolute;
+  top: 62%;
+  left: 39%;
+  width: 130px;
+  height: 27px;
+  background-color: transparent;
+  color: white;
+  border:  transparent;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 20;
+}
+
+.botao-pasta {
+  position: absolute;
+  top: 30%;
+  left: 72%;
+  width: 30px;
+  height: 30px;
+  background-color: transparent;
+  color: white;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 20;
+}
+
+.botao-setup {
+  position: absolute;
+  top: 32%;
+  left: 22%;
+  width: 250px;
+  height: 10px;
+  background-color: transparent;
+  color: white;
+  border: transparent;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 20;
+}
+
+/* Campo de texto visível */
+.campo-pesquisa {
+  position: absolute;
+  top: 1%;
+  left: 0%;
+  width: 570px;
+  height: 5px;
+  border: transparent;
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: 16px;
+  z-index: 20;
+}
+
+/*Módulo intermediário*/
+/*Botão etpa 1*/
+.botao-chrome {
+  position: absolute;
+  top: 44%;
+  left: 2%;
+  width: 30px;
+  height: 40px;
+  background-color: transparent;
+  color: white;
+  border: transparent;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 20;
+}
+/*Etapa 2*/
+.botao-pesquisa {
+  position: absolute;
+  top: 42%;
+  left: 25%;
+  width: 300px;
+  height: 16px;
+  background-color: transparent;
+  color: black;
+  border: transparent;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 20;
+}
+
+.campo-imagem {
+  position: absolute;
+  top: 10%;
+  left: 20%;
+  width: 570px;
+  height: 5px;
+  border: transparent;
+  border-radius: 12px;
+  padding: 5px 10px;
+  font-size: 16px;
+  z-index: 20;
+}
+
+/* etapa 3*/
+.botao-imagem {
+  position: absolute;
+  top: 39%;
+  left: 36%;
+  width: 100px;
+  height: 86px;
+  background-color: transparent;
+  color: black;
+  border: transparent;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 20;
+}
+
+/* etapa 4*/
+.botao-baixar {
+  position: absolute;
+  top: 73%;
+  left: 60%;
+  width: 155px;
+  height: 16px;
+  background-color: transparent;
+  color: black;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 20;
+}
+
+/*etapa 5*/
+.botao-point {
+  position: absolute;
+  top: 4%;
+  left: 95%;
+  width: 30px;
+  height: 16px;
+  background-color: transparent;
+  color: black;
+  border:transparent;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 20;
+}
+
+/* etapa 6*/
+.botao-historico {
+  position: absolute;
+  top: 36%;
+  left: 25%;
+  width: 300px;
+  height: 16px;
+  background-color: transparent;
+  color: black;
+  border: transparent;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  z-index: 20;
+}

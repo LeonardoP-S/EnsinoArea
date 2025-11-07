@@ -1,0 +1,38 @@
+{
+  "aluno": {
+    "modulos": {
+      "basico": { 
+        "concluido": false, 
+        "liberado": true,
+        "quizIntroducaoConcluido": false,
+        "notaQuizIntroducao": null,
+        "aprofundamentoLiberado": false,
+        "quizMeioConcluido": false,
+        "quizFinalConcluido": false
+      },
+      "intermediario": { 
+        "concluido": false, 
+        "liberado": false,
+        "quizIntroducaoConcluido": false,
+        "notaQuizIntroducao": null,
+        "aprofundamentoLiberado": false,
+        "quizMeioConcluido": false,
+        "quizFinalConcluido": false
+      },
+      "avancado": { 
+        "concluido": false, 
+        "liberado": false
+      }
+    }
+  },
+  "capitulos": {
+    "introducao": false,
+    "meio": false,
+    "final": false
+  },
+  "capitulosInter": {
+    "introducao": false,
+    "meio": false,
+    "final": false
+  }
+}

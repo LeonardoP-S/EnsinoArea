@@ -1,0 +1,310 @@
+@charset "UTF-8";
+
+/*
+#232427
+#7b95c5
+#002e72
+#3178c9
+#454fda
+#aa6517
+*/
+
+@font-face {
+    font-family: 'Android';
+    src: url('/fontes/IDroid.otf') format('opentype');
+    font-weight: normal;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Passion+One:wght@400;700;900&family=Sriracha&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --cor0:#c4d2ec;
+    --cor1:#7b95c5;
+    --cor2:#3178c9;
+    --cor3:#002e72;
+    --cor4:#1e27a5;
+    --cor5:#232427;
+    --cor6:#aa6517;
+    --cor7:#3d3d8f;
+
+    --fonte-padrao:"Work Sans", Helvetica, sans-serif;
+    --fonte-destaque: 'Bebas Neue', cursive;
+    --fonte-android: 'Android', Cursive;
+
+}
+
+* {
+    margin: 0px;/*Margem*/
+    padding: 0px;/*prenchimento*/
+}
+
+body {
+    background-color: var(--cor0);
+    font-family: var(--fonte-padrao);
+}
+
+header {
+    background-image: linear-gradient(to bottom, var(--cor2), var(--cor5));
+    min-height: 150px;
+    text-align: center;
+    padding-top: 40px;
+}
+
+header > h1 {/* organizar o header e componentes*/
+    color: white;
+    font-family: var(--fonte-android);
+    font-size: 3em;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 0px rgba(0, 0, 0, 0.315);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--cor5);
+    padding: 10px;
+    box-shadow: 0px 7px 9px rgba(0, 0, 0, 0.315);
+}
+
+nav > a {
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition-duration: .5s;
+}
+
+nav > a:hover {
+    background-color: var(--cor2);
+    color: var(--cor3);
+}
+
+#logoutButton {
+    background-color: var(--cor5);
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-left: 15px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#logoutButton:hover {
+    background-color: var(--cor2);
+    color: var(--cor4);
+    transform: scale(1.05); /* Leve efeito de zoom */
+}
+
+main {
+    max-width: 300px;
+    max-width: 1000px;
+    margin: auto;
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.315);
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+main h1 {
+    color: var(--cor4);
+    font-weight: normal;
+    font-family: var(--fonte-android);
+    font-size: 1.8em;
+    background-image: linear-gradient(to right, var(--cor0), transparent);
+}
+
+main h2 {
+    font-family: var(--fonte-android);
+    color: var(--cor4);
+    font-size: 1.3em;
+    font-weight: normal;
+    background-image: linear-gradient(to right, var(--cor1), transparent);
+    text-indent: 8px;
+}
+
+main h3 {
+    font-family: var(--fonte-android);
+    color: #1e27a5;
+    font-size: 1.2em;
+    font-weight: normal;
+    background-image: linear-gradient(to left, var(--cor7), transparent);
+}
+
+main p {
+    margin: 15px 0px;
+    margin: 15px 0px;/*lembrar  fazer esse controle seja me margem ou sombra esses são os posicionamentos cima, direita, baixo e esquerda*/
+    text-align: justify;
+    text-indent: 30px;
+    font-size: 1em;
+    line-height: 2em;
+}
+
+main strong {
+    color: var(--cor3);
+    font-weight: bold;
+}
+
+main a {
+    text-decoration: none;
+    font-weight: bold;
+    color: var(--cor4);
+    background-color: var(--cor1);
+    padding: 2px 6px;
+}
+
+main a:hover {
+    text-decoration: underline;
+    color: var(--cor4);
+}
+
+div.video {
+    background-color: var(--cor5);
+    margin: 0px -20px 30px -20px;
+    padding: 20px;
+    padding-bottom: 50%;
+    position: relative;
+}
+
+div.video > iframe {
+    position: absolute;
+    top: 5%;
+    left: 5%;
+    width: 90%;
+    height: 90%;
+}
+
+#modulos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+#modulos button {
+    background-color: var(--cor3);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 15px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2 ease;
+}
+
+#modulos button:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+/*Bloqueado para teste no momento */
+#btn-intermediario, #btn-avancado {
+    background: #ccc;
+    color: #666;
+    cursor: not-allowed;
+    box-shadow: none;
+    pointer-events: none;
+}
+
+.botao-quiz {
+    
+    position: center;
+}
+
+footer {
+    background-color: var(--cor3);
+    color: white;
+    text-align: center;
+    font-size: 0.8em;
+    padding: 5px;
+}
+
+footer a {
+    color: white;
+    font-weight: bolder;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+    color: var(--cor1);
+}
+
+/* === ESTILO DOS BOTÕES DE ETAPAS (ÁREA DE ENSINO) === */
+
+#nivel-basico,
+#nivel-intermediario {
+    text-align: center;
+    margin-top: 40px;
+}
+
+#nivel-basico h3,
+#nivel-intermediario h3 {
+    color: var(--cor3);
+    font-size: 1.6em;
+    margin-bottom: 25px;
+}
+
+/* Container de botões */
+#nivel-basico button,
+#nivel-intermediario button {
+    background: linear-gradient(135deg, var(--cor2), var(--cor4));
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 30px;
+    margin: 10px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+/* Efeito ao passar o mouse */
+#nivel-basico button:hover,
+#nivel-intermediario button:hover {
+    background: linear-gradient(135deg, var(--cor1), var(--cor3));
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.25);
+}
+
+/* Efeito ao clicar */
+#nivel-basico button:active,
+#nivel-intermediario button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* Versão responsiva para telas menores */
+@media (max-width: 600px) {
+    #nivel-basico button,
+    #nivel-intermediario button {
+        width: 80%;
+        padding: 14px;
+        font-size: 1em;
+    }
+}
+
+
+/* Corrige prioridade de cliques nas seções principais */
+#modulos,
+#nivel-basico,
+#nivel-intermediario {
+  position: relative;
+  z-index: 100; /* Garante que os botões principais fiquem acima das camadas dos módulos */
+}
+
+#modulo-container {
+  position: relative;
+  z-index: 50;
+}
